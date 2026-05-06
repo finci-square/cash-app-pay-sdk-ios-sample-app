@@ -47,6 +47,7 @@ internal enum Asset {
   internal enum Images {
     internal static let card = ImageAsset(name: "card")
     internal static let dollarSign = ImageAsset(name: "dollarSign")
+    internal static let cashAppPayLogo = ImageAsset(name: "cashAppPayLogo")
     internal static let coffee = ImageAsset(name: "coffee")
   }
 }

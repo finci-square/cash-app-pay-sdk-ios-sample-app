@@ -40,6 +40,12 @@
 		5FE4114C293018E4000DC396 /* NavigationTitleView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5FE4114B293018E4000DC396 /* NavigationTitleView.swift */; };
 		5FE4114E293019A8000DC396 /* LogoView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5FE4114D293019A8000DC396 /* LogoView.swift */; };
 		5FE4115129311449000DC396 /* Appearance.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5FE4115029311449000DC396 /* Appearance.swift */; };
+		DE502F0000000000000000B1 /* RawCustomerRequestAPI.swift in Sources */ = {isa = PBXBuildFile; fileRef = DE502F0000000000000000A1 /* RawCustomerRequestAPI.swift */; };
+		DE502F0000000000000000B2 /* DemoMenuViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = DE502F0000000000000000A2 /* DemoMenuViewController.swift */; };
+		DE502F0000000000000000B4 /* DemoResultViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = DE502F0000000000000000A4 /* DemoResultViewController.swift */; };
+		DE502F0000000000000000B7 /* CashAppDeeplink.swift in Sources */ = {isa = PBXBuildFile; fileRef = DE502F0000000000000000A7 /* CashAppDeeplink.swift */; };
+		DE502F0000000000000000B5 /* PayoutsDemoViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = DE502F0000000000000000A5 /* PayoutsDemoViewController.swift */; };
+		DE502F0000000000000000B6 /* ProfileSharingDemoViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = DE502F0000000000000000A6 /* ProfileSharingDemoViewController.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -78,6 +84,12 @@
 		5FE4114D293019A8000DC396 /* LogoView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LogoView.swift; sourceTree = "<group>"; };
 		5FE4115029311449000DC396 /* Appearance.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Appearance.swift; sourceTree = "<group>"; };
 		CA8FEE3FEFDA919B6DD67135 /* Pods-CashAppPayKitiOSSampleApp.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-CashAppPayKitiOSSampleApp.debug.xcconfig"; path = "Target Support Files/Pods-CashAppPayKitiOSSampleApp/Pods-CashAppPayKitiOSSampleApp.debug.xcconfig"; sourceTree = "<group>"; };
+		DE502F0000000000000000A1 /* RawCustomerRequestAPI.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RawCustomerRequestAPI.swift; sourceTree = "<group>"; };
+		DE502F0000000000000000A2 /* DemoMenuViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DemoMenuViewController.swift; sourceTree = "<group>"; };
+		DE502F0000000000000000A4 /* DemoResultViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DemoResultViewController.swift; sourceTree = "<group>"; };
+		DE502F0000000000000000A7 /* CashAppDeeplink.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CashAppDeeplink.swift; sourceTree = "<group>"; };
+		DE502F0000000000000000A5 /* PayoutsDemoViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PayoutsDemoViewController.swift; sourceTree = "<group>"; };
+		DE502F0000000000000000A6 /* ProfileSharingDemoViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileSharingDemoViewController.swift; sourceTree = "<group>"; };
 		DE880E5EB4B66708CD1D798D /* Pods_CashAppPayKitiOSSampleApp.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_CashAppPayKitiOSSampleApp.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
@@ -126,10 +138,24 @@
 				5F7A35C9292C5B51003E4478 /* Models */,
 				5F7A35CC292C5C17003E4478 /* Extensions */,
 				5F7A35D6292C750C003E4478 /* Views */,
+				DE502F0000000000000000C1 /* DemoFlows */,
 				5F7A3588292C1CC6003E4478 /* LaunchScreen.storyboard */,
 				5F7A358B292C1CC6003E4478 /* Info.plist */,
 			);
 			path = CashAppPayKitiOSSampleApp;
+			sourceTree = "<group>";
+		};
+		DE502F0000000000000000C1 /* DemoFlows */ = {
+			isa = PBXGroup;
+			children = (
+				DE502F0000000000000000A1 /* RawCustomerRequestAPI.swift */,
+				DE502F0000000000000000A7 /* CashAppDeeplink.swift */,
+				DE502F0000000000000000A2 /* DemoMenuViewController.swift */,
+				DE502F0000000000000000A4 /* DemoResultViewController.swift */,
+				DE502F0000000000000000A5 /* PayoutsDemoViewController.swift */,
+				DE502F0000000000000000A6 /* ProfileSharingDemoViewController.swift */,
+			);
+			path = DemoFlows;
 			sourceTree = "<group>";
 		};
 		5F7A35AE292C1D6C003E4478 /* Generated */ = {
@@ -403,6 +429,12 @@
 				5F7A35EC292D7CAD003E4478 /* ContactView.swift in Sources */,
 				5F7A35EE292D7CCC003E4478 /* CartView.swift in Sources */,
 				5F7A35DA292D0E80003E4478 /* NSAttributedString+Font.swift in Sources */,
+				DE502F0000000000000000B1 /* RawCustomerRequestAPI.swift in Sources */,
+				DE502F0000000000000000B7 /* CashAppDeeplink.swift in Sources */,
+				DE502F0000000000000000B2 /* DemoMenuViewController.swift in Sources */,
+				DE502F0000000000000000B4 /* DemoResultViewController.swift in Sources */,
+				DE502F0000000000000000B5 /* PayoutsDemoViewController.swift in Sources */,
+				DE502F0000000000000000B6 /* ProfileSharingDemoViewController.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
